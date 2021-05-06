@@ -28,6 +28,7 @@ Arrow keys should be used to control snake movement. Speed of the snake should i
 
 # Release Plans
 [[/Wiki_Images/chart.png|Gantt_Chart]]
+[[/Images/bryan_image.jpeg | height = 150px]]
 
 # Risks
 
