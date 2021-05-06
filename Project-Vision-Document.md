@@ -26,10 +26,10 @@ The game must have a scoreboard which saves the top 5 scores with a user preferr
 
 Arrow keys should be used to control snake movement. Speed of the snake should increase as it grows, and user should be able to select a speed (which is equivalent to difficulty) before game start. The game should start with 3 life. Each time snake hits an obstacle or if it hits itself, a life should be deducted. When life is reduced to 0, game over screen with scoreboard should popup. The game should include obstacles which popups at random places over the map. Finally, there should be 3 types of food (normal food for snake growth, food which gives snake additional life and a food which enable God mode for a given period). 
 
-[[/Images/flowchart.PNG]]
+[[/Wiki_Images/flowchart.jpg]]
 
 # Release Plans
-[[/Images/ganttchart.png]]
+[[/Wiki_Images/ganttchart.JPG]]
 
 # Risks
 
