@@ -19,8 +19,30 @@ The features of C# that can help to develop a robust application includes:
 There was another alternative of programming language that was taken into consideration which is Python. However, the final decision was to use C# language. One of the reasons C# was chosen is that all of us have learned C# language in the past. We will have to spend some time to learn Python language if we decide to use it. Although it takes more effort to write code using C# compared to Python, it is more efficient in terms of its performance.
 
 # Scope / Initial Requirements 
-# Risks
+
+Our aim is to re-create a single player Snake game with a few interesting enhancements. The game is to be developed on top of a current repo which is written in the C# language and should run on windows PC. 
+
+The game must have a scoreboard which saves the top 5 scores with a user preferred username. The scoreboard should be viewable anytime from the main interface. And current live score and remaining “life” left should be seen on main game interface.  
+
+Arrow keys should be used to control snake movement. Speed of the snake should increase as it grows, and user should be able to select a speed (which is equivalent to difficulty) before game start. The game should start with 3 life. Each time snake hits an obstacle or if it hits itself, a life should be deducted. When life is reduced to 0, game over screen with scoreboard should popup. The game should include obstacles which popups at random places over the map. Finally, there should be 3 types of food (normal food for snake growth, food which gives snake additional life and a food which enable God mode for a given period). 
+
 # Release Plans
+# Risks
+
+As Mr. Tom DeMarco, Tim Lister has said, projects with no real risks are losers because they are almost always devoid of benefit.  
+
+After a few discussions and vigorous thought experiments we have identified a couple of critical risks which may arise in the development of this project. Due to the tight time frame for project completion, the individual tasks/ iterations should be finished precisely for the expected release dates with no room for error in order for the team to be able to test the program and ‘stamp’ complete by the required date. 
+
+The fact that the team consists of amateur programmers and all members are working simultaneously on several other projects makes the risks even higher. Furthermore, since it is a team of just 3 programmers, an absence of 1 programmer, or unable to commit due to any circumstances would lead to 33% reduction in productivity of the group could lead to catastrophe. Overall, all risks point at same direction, which is the risk associated with time management. 
+
+To tackle the mentioned problems, understanding is the key. Having a good quantitative estimate of the risk exposure could provide a better understanding of the problem. But due to the nature of the project, it is difficult to have a good estimation. And estimations are subjective and often time-consuming. And no “real” risk management can be performed unless both, probability and impact of a risk is known. Hence an accurate probability for risk exposure cannot be calculated for this project. Therefore, it is fair to say without a good mitigation strategy the risk probability is high and risk impact could be serious if not catastrophic. 
+
+To reduce the impact of the above-mentioned project risks, SCRUM from agile framework would be used, therefore dividing the project into relatively small parts in order to encourage frequent continuous integrations which would enable easier findings and fixing of bugs/issues. Alongside, frequent stand-up meetings would be conducted to ensure the progress of individual tasks and keep the team up to date. “Truck Factoring” suggests we could complete the project accounting the contingency plan, with a loss of 33% (regardless of which member) which is the maximum staff loss the team can handle to complete the project successfully. Hence the distribution of knowledge amongst team members is crucial. 
+
+Furthermore, we have included a 2-day buffer prior to required date. For further preventive measures, our team has discussed the scope one by one to finalize the requirements (to avoid ambiguity and problem framing) and ordered the tasks based on level of importance. So, as a contingency, the last 2 tasks (sound and game over screen) may be dropped and launch the application without much loss on the game play experience.  
+
+Note: Under the circumstances, risk transfer is not an option for our team for this project. 
+
 # Assumptions 
 In order to work on our project, we may need to have some assumptions about our users and about our teams since we need to set a standard for them in order to know at which level we can start our project. Let us say that we do not make any assumptions about our target users, it means that we might need to consider every background possibility of our users that may make our project being harder to be work with later on since we need to consider too many things that are actually unnecessary. Assumption itself means that we believe something really happens in that period of time even though we have not seen it by ourselves as a whole, such as assuming that everyone can code in C# when we want to work with C# program. By having this assumption, we have actually identified a risk that may happen in our project later on and we want to prevent it by having these assumptions been made for our team. 
 
